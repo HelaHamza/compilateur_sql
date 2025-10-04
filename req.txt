@@ -1,0 +1,20 @@
+select * from users;
+select distinct name from employees where age > 30;
+select count(*) from orders where status = 'shipped';
+select name from users where age = 25 order by name;
+select a fro b;
+
+delete from students where age < 18;
+delete from employees;
+
+insert into employees (name, position) values ('John', 'Manager');
+insert into users (name, age) values ('Bob', 30);
+
+update students set age = 21 where name = 'Alice';
+update employees set position = 'Senior Manager';
+
+create table logs (id int, action varchar(255));
+create table logs (id int, action );
+
+drop table customers;
+ 
